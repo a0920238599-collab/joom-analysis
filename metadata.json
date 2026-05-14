@@ -1,0 +1,6 @@
+{
+  "name": "Joom Ad Analyzer",
+  "description": "Professional advertising potential analysis system for Joom platform products, featuring automated score calculation based on multi-dimensional metrics, Min-Max normalization, and export capabilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
